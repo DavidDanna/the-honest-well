@@ -1,0 +1,9 @@
+# Cloudflare Pages project for thehonestwell.pages.dev (static site + private voice inbox).
+# Deploy with ./deploy.sh (copies ../website into ./public first).
+name = "thehonestwell"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "VOICE"
+id = "0d41e9f659bb4d0cb913a1939e47284c"

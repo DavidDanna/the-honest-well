@@ -1,0 +1,420 @@
+{
+  "carousels": [
+    {
+      "id": "detox-drinks",
+      "title": "Detox drinks don't clean your liver.",
+      "summary": "Myth vs fact: your body already has its own cleanup system. The liver is its main filter, and your kidneys filter waste and move it out of your body.",
+      "sourceName": "Harvard Health",
+      "sourceTitle": "The dubious practice of detox. Also: NIH NCCIH, Detoxes and Cleanses: What You Need To Know.",
+      "sourceUrl": "https://www.health.harvard.edu/staying-healthy/the-dubious-practice-of-detox",
+      "made": "2026-12-03",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/detox-drinks/slide-01.jpg",
+          "webp": "assets/guides/detox-drinks/slide-01.webp",
+          "alt": "Detox drinks don't clean the liver. Myth vs fact: what Harvard Health and the NIH say"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-02.jpg",
+          "webp": "assets/guides/detox-drinks/slide-02.webp",
+          "alt": "Your liver is the main filter"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-03.jpg",
+          "webp": "assets/guides/detox-drinks/slide-03.webp",
+          "alt": "Real detox is medical care"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-04.jpg",
+          "webp": "assets/guides/detox-drinks/slide-04.webp",
+          "alt": "A bottled cleanse is not that"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-05.jpg",
+          "webp": "assets/guides/detox-drinks/slide-05.webp",
+          "alt": "Juice cleanse weight loss"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-06.jpg",
+          "webp": "assets/guides/detox-drinks/slide-06.webp",
+          "alt": "Laxative cleanses"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-07.jpg",
+          "webp": "assets/guides/detox-drinks/slide-07.webp",
+          "alt": "Source: Harvard Health"
+        },
+        {
+          "jpg": "assets/guides/detox-drinks/slide-08.jpg",
+          "webp": "assets/guides/detox-drinks/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "same-calories-plates",
+      "title": "Same calories. Very different plates.",
+      "summary": "Energy density is the number of calories in a given amount of food. Low-energy-dense foods let you eat more food for fewer calories, which helps you feel full.",
+      "sourceName": "Mayo Clinic",
+      "sourceTitle": "Weight loss: Feel full on fewer calories (Mayo Clinic Staff, Jan. 12, 2024).",
+      "sourceUrl": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/weight-loss/art-20044318",
+      "made": "2026-12-02",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-01.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-01.webp",
+          "alt": "Same calories. Very different plates.. What Mayo Clinic says about feeling full on fewer calories"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-02.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-02.webp",
+          "alt": "A small order of fries, calories, 250"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-03.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-03.webp",
+          "alt": "1 cup of raisins, calories, 480"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-04.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-04.webp",
+          "alt": "One pat of butter, of raw broccoli, = 2 cups"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-05.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-05.webp",
+          "alt": "Half a grapefruit, calories, 64"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-06.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-06.webp",
+          "alt": "1 cup air-popped popcorn, calories, 30"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-07.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-07.webp",
+          "alt": "Source: Mayo Clinic"
+        },
+        {
+          "jpg": "assets/guides/same-calories-plates/slide-08.jpg",
+          "webp": "assets/guides/same-calories-plates/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "winter-vitamin-d",
+      "title": "Why winter makes vitamin D harder.",
+      "summary": "Your body makes vitamin D when bare skin is exposed to the sun, but clouds, smog, older age, darker skin, and keeping covered reduce how much you make. Your skin does not make vitamin D from sunlight through a window.",
+      "sourceName": "NIH Office of Dietary Supplements",
+      "sourceTitle": "Vitamin D: Fact Sheet for Consumers (updated November 8, 2022).",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+      "made": "2026-12-01",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-01.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-01.webp",
+          "alt": "Why winter makes vitamin D harder. What the NIH Office of Dietary Supplements says"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-02.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-02.webp",
+          "alt": "Your skin makes it from sun"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-03.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-03.webp",
+          "alt": "Adults 19 to 70 need, (15 mcg) a day, 600 IU"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-04.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-04.webp",
+          "alt": "Fatty fish are top sources"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-05.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-05.webp",
+          "alt": "Fortified milk has about, (3 mcg) per cup, 120 IU"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-06.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-06.webp",
+          "alt": "Adult upper limit, (100 mcg) a day, 4,000 IU"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-07.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-07.webp",
+          "alt": "Source: NIH Office of Dietary Supplements"
+        },
+        {
+          "jpg": "assets/guides/winter-vitamin-d/slide-08.jpg",
+          "webp": "assets/guides/winter-vitamin-d/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "walk-after-meals",
+      "title": "Walk after meals: don't wait for January to start this one small habit.",
+      "summary": "Harvard Health suggests a short stroll after lunch or dinner. Using the large muscles in your legs helps absorb the glucose load from the meal, which helps regulate blood sugar and insulin levels.",
+      "sourceName": "Harvard Health",
+      "sourceTitle": "How much do you sit, stand, and move each day? (March 1, 2024)",
+      "sourceUrl": "https://www.health.harvard.edu/heart-health/how-much-do-you-sit-stand-and-move-each-day",
+      "made": "2026-11-30",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-01.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-01.webp",
+          "alt": "Don't wait for January. Walk after a meal. A short stroll after lunch or dinner, per Harvard Health"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-02.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-02.webp",
+          "alt": "Your legs do the work"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-03.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-03.webp",
+          "alt": "Average time spent sitting, a day, 10.4 hours"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-04.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-04.webp",
+          "alt": "Swap sitting for movement, can make a difference, 5 minutes"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-05.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-05.webp",
+          "alt": "In a five-minute walk, counts as brisk, 500 steps"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-06.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-06.webp",
+          "alt": "Blood sugar peaks, minutes after a meal, 30 to 90"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-07.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-07.webp",
+          "alt": "Source: Harvard Health"
+        },
+        {
+          "jpg": "assets/guides/walk-after-meals/slide-08.jpg",
+          "webp": "assets/guides/walk-after-meals/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "winter-hydration",
+      "title": "You feel less thirsty in winter. That's the problem",
+      "summary": "Cleveland Clinic says people tend to drink fewer fluids in winter and the thirst mechanism isn't as strong in the cold, but you still need that water.",
+      "sourceName": "Cleveland Clinic",
+      "sourceTitle": "How Cold Weather Can Weaken Your Immune System (Mar",
+      "sourceUrl": "https://health.clevelandclinic.org/does-cold-weather-make-you-sick",
+      "made": "2026-11-27",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/winter-hydration/slide-01.jpg",
+          "webp": "assets/guides/winter-hydration/slide-01.webp",
+          "alt": "You feel less thirsty in winter. That's the problem. You still need that water in the cold, says Cleveland Clinic"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-02.jpg",
+          "webp": "assets/guides/winter-hydration/slide-02.webp",
+          "alt": "Thirst is quieter in the cold"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-03.jpg",
+          "webp": "assets/guides/winter-hydration/slide-03.webp",
+          "alt": "A daily starting point for men, about 13 cups (3.1 liters) of fluid, 104 oz"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-04.jpg",
+          "webp": "assets/guides/winter-hydration/slide-04.webp",
+          "alt": "A daily starting point for women, about 9 cups (2.1 liters) of fluid, 73 oz"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-05.jpg",
+          "webp": "assets/guides/winter-hydration/slide-05.webp",
+          "alt": "Check the color, not the thirst"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-06.jpg",
+          "webp": "assets/guides/winter-hydration/slide-06.webp",
+          "alt": "Not a fan of cold water?"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-07.jpg",
+          "webp": "assets/guides/winter-hydration/slide-07.webp",
+          "alt": "Source: Cleveland Clinic"
+        },
+        {
+          "jpg": "assets/guides/winter-hydration/slide-08.jpg",
+          "webp": "assets/guides/winter-hydration/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "flu-what-helps",
+      "title": "What actually helps when you have the flu",
+      "summary": "The CDC says most people with flu have mild illness and do not need medical care or antiviral drugs. What helps.",
+      "sourceName": "CDC + Mayo Clinic",
+      "sourceTitle": "CDC, Flu: What To Do If You Get Sick, and Signs and Symptoms of Flu",
+      "sourceUrl": "https://www.cdc.gov/flu/takingcare/index.html",
+      "made": "2026-11-26",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-01.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-01.webp",
+          "alt": "Got the flu? Here's what actually helps. Most flu is mild. Rest, fluids, and knowing when to get care"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-02.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-02.webp",
+          "alt": "Rest and stay home"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-03.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-03.webp",
+          "alt": "Drink plenty of liquids"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-04.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-04.webp",
+          "alt": "Back to normal activities after, fever-free, no fever meds, 24 hours"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-05.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-05.webp",
+          "alt": "Higher risk? Call your doctor early, antivirals work best started within, 2 days"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-06.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-06.webp",
+          "alt": "Emergency warning signs"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-07.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-07.webp",
+          "alt": "Source: CDC + Mayo Clinic"
+        },
+        {
+          "jpg": "assets/guides/flu-what-helps/slide-08.jpg",
+          "webp": "assets/guides/flu-what-helps/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "holiday-sodium",
+      "title": "Holiday sodium: most of it isn't from the salt shaker 🧂",
+      "summary": "The CDC says most sodium comes from processed and restaurant foods. Top sources for U.S. adults include deli meat sandwiches, soups, pizza, poultry, breads and rolls, and cheese. Packaged or processed soups, vegetables, and poultry often contain sodium, so look for no- to low-sodium options.",
+      "sourceName": "CDC",
+      "sourceTitle": "About Sodium and Health (updated June 29, 2026). Top-sources table from NHANES 2021–2023.",
+      "sourceUrl": "https://www.cdc.gov/salt/about/index.html",
+      "made": "2026-11-25",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-01.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-01.webp",
+          "alt": "Most holiday sodium isn't from the salt shaker. Where it really comes from, per the CDC"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-02.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-02.webp",
+          "alt": "Processed & restaurant foods"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-03.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-03.webp",
+          "alt": "Top sources for U.S. adults"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-04.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-04.webp",
+          "alt": "Packaged soups, veggies, poultry"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-05.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-05.webp",
+          "alt": "Americans average more than, sodium per day, 3,300 mg"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-06.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-06.webp",
+          "alt": "1 teaspoon of table salt, sodium, about, 2,400 mg"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-07.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-07.webp",
+          "alt": "Source: CDC"
+        },
+        {
+          "jpg": "assets/guides/holiday-sodium/slide-08.jpg",
+          "webp": "assets/guides/holiday-sodium/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    },
+    {
+      "id": "potassium",
+      "title": "Foods with more potassium than a banana",
+      "summary": "A medium banana has 422 mg of potassium. These servings have more, according to the NIH Office of Dietary Supplements potassium fact sheet (Table 2, values from USDA FoodData Central, 2019).",
+      "sourceName": "NIH Office of Dietary Supplements",
+      "sourceTitle": "Potassium fact sheet for health professionals, Table 2. Values from USDA FoodData Central, 2019.",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/",
+      "made": "2026-11-25",
+      "disclaimer": "General info, not medical advice. Talk with your doctor about your own health.",
+      "slides": [
+        {
+          "jpg": "assets/guides/potassium/slide-01.jpg",
+          "webp": "assets/guides/potassium/slide-01.webp",
+          "alt": "Bananas aren't #1 for potassium. 4 everyday foods that beat one"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-02.jpg",
+          "webp": "assets/guides/potassium/slide-02.webp",
+          "alt": "Lentils, cooked, 1 cup, 731 mg"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-03.jpg",
+          "webp": "assets/guides/potassium/slide-03.webp",
+          "alt": "Acorn squash, mashed, 1 cup, 644 mg"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-04.jpg",
+          "webp": "assets/guides/potassium/slide-04.webp",
+          "alt": "Baked potato, flesh only, 1 medium, 610 mg"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-05.jpg",
+          "webp": "assets/guides/potassium/slide-05.webp",
+          "alt": "Kidney beans, canned, 1 cup, 607 mg"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-06.jpg",
+          "webp": "assets/guides/potassium/slide-06.webp",
+          "alt": "SAVE THIS: Potassium per serving vs a banana"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-07.jpg",
+          "webp": "assets/guides/potassium/slide-07.webp",
+          "alt": "Source: NIH Office of Dietary Supplements"
+        },
+        {
+          "jpg": "assets/guides/potassium/slide-08.jpg",
+          "webp": "assets/guides/potassium/slide-08.webp",
+          "alt": "General info, not medical advice. Talk with your doctor about your own health."
+        }
+      ]
+    }
+  ]
+}

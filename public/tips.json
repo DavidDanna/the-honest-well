@@ -1,0 +1,169 @@
+{
+  "tips": [
+    {
+      "id": "kontomire-greens",
+      "title": "Kontomire Is a Nutrient-Dense Green, Not a Cure",
+      "summary": "Kontomire (cocoyam or taro leaves) is a familiar Ghanaian leafy green. It's a nutritious food, not a cure.",
+      "sourceName": "NIH Office of Dietary Supplements",
+      "sourceTitle": "Vitamin A and Carotenoids: Fact Sheet for Consumers",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminA-Consumer/",
+      "video": "assets/videos/kontomire-greens.mp4",
+      "poster": "assets/videos/kontomire-greens.jpg",
+      "made": "2026-12-04"
+    },
+    {
+      "id": "detox-drinks",
+      "title": "Detox Drinks Don't Clean Your Liver",
+      "summary": "Myth: a detox drink or juice cleanse cleans out your liver. Fact: your body already has its own cleanup system.",
+      "sourceName": "Harvard Health",
+      "sourceTitle": "The dubious practice of detox",
+      "sourceUrl": "https://www.health.harvard.edu/staying-healthy/the-dubious-practice-of-detox",
+      "video": "assets/videos/detox-drinks.mp4",
+      "poster": "assets/videos/detox-drinks.jpg",
+      "made": "2026-12-03"
+    },
+    {
+      "id": "same-calories-plates",
+      "title": "Same Calories, Very Different Plates",
+      "summary": "Two plates can have the same calories and look completely different. Here's what Mayo Clinic says about energy density, the number of calories in a given amount of food: - Low-energy-dense foods let you eat more food for fewer calories, which helps you feel full.",
+      "sourceName": "Mayo Clinic",
+      "sourceTitle": "Weight loss: Feel full on fewer calories (Mayo Clinic Staff, Jan. 12, 2024)",
+      "sourceUrl": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/weight-loss/art-20044318",
+      "video": "assets/videos/same-calories-plates.mp4",
+      "poster": "assets/videos/same-calories-plates.jpg",
+      "made": "2026-12-02"
+    },
+    {
+      "id": "winter-vitamin-d",
+      "title": "Why Winter Makes Vitamin D Harder",
+      "summary": "Short days and heavy coats can make vitamin D harder to get. Here's what the NIH Office of Dietary Supplements says: - Your body makes vitamin D when your bare skin is exposed to the sun.",
+      "sourceName": "NIH Office of Dietary Supplements",
+      "sourceTitle": "Vitamin D: Fact Sheet for Consumers",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+      "video": "assets/videos/winter-vitamin-d.mp4",
+      "poster": "assets/videos/winter-vitamin-d.jpg",
+      "made": "2026-12-01"
+    },
+    {
+      "id": "walk-after-meals",
+      "title": "Don't Wait for January: Walk After a Meal",
+      "summary": "No 90-day challenge needed. One small habit you can start today: a short walk after a meal.",
+      "sourceName": "Harvard Health",
+      "sourceTitle": "How much do you sit, stand, and move each day?",
+      "sourceUrl": "https://www.health.harvard.edu/heart-health/how-much-do-you-sit-stand-and-move-each-day",
+      "video": "assets/videos/walk-after-meals.mp4",
+      "poster": "assets/videos/walk-after-meals.jpg",
+      "made": "2026-11-30"
+    },
+    {
+      "id": "sleep-habit",
+      "title": "The Sleep Habit That Matters More Than a New Pill",
+      "summary": "Before you buy another sleep supplement, try the habits the CDC actually lists for better sleep: - Go to bed and get up at the same time every day. - Keep your bedroom quiet, relaxing, and at a cool temperature.",
+      "sourceName": "CDC",
+      "sourceTitle": "About Sleep",
+      "sourceUrl": "https://www.cdc.gov/sleep/about/index.html",
+      "video": "assets/videos/sleep-habit.mp4",
+      "poster": "assets/videos/sleep-habit.jpg",
+      "made": "2026-11-29"
+    },
+    {
+      "id": "winter-hydration",
+      "title": "You Feel Less Thirsty in Winter. That's the Problem",
+      "summary": "Cleveland Clinic says people tend to drink fewer fluids in winter, and the thirst mechanism isn't as strong in the cold, but you still need that water. What helps: - Don't wait for thirst.",
+      "sourceName": "Cleveland Clinic",
+      "sourceTitle": "How Cold Weather Can Weaken Your Immune System",
+      "sourceUrl": "https://health.clevelandclinic.org/does-cold-weather-make-you-sick",
+      "video": "assets/videos/winter-hydration.mp4",
+      "poster": "assets/videos/winter-hydration.jpg",
+      "made": "2026-11-28"
+    },
+    {
+      "id": "flu-what-helps",
+      "title": "What Actually Helps When You Have the Flu",
+      "summary": "The CDC says most people with flu have mild illness and do not need medical care or antiviral drugs. What actually helps: - Rest and stay home.",
+      "sourceName": "CDC",
+      "sourceTitle": "Flu: What To Do If You Get Sick",
+      "sourceUrl": "https://www.cdc.gov/flu/takingcare/index.html",
+      "video": "assets/videos/flu-what-helps.mp4",
+      "poster": "assets/videos/flu-what-helps.jpg",
+      "made": "2026-11-27"
+    },
+    {
+      "id": "holiday-sodium",
+      "title": "Most Holiday Sodium Isn't From the Salt Shaker",
+      "summary": "Most sodium Americans eat comes from processed and restaurant foods, not the salt shaker (CDC). Top sources of sodium for U.S.",
+      "sourceName": "CDC",
+      "sourceTitle": "About Sodium and Health",
+      "sourceUrl": "https://www.cdc.gov/salt/about/index.html",
+      "video": "assets/videos/holiday-sodium.mp4",
+      "poster": "assets/videos/holiday-sodium.jpg",
+      "made": "2026-11-26"
+    },
+    {
+      "id": "potassium-foods",
+      "title": "Bananas Aren't the Top Potassium Food: 3 That Beat One",
+      "summary": "A medium banana has 422 mg of potassium. These everyday foods have more per serving (NIH Office of Dietary Supplements, Table 2): - Lentils, cooked, 1 cup: 731 mg - Baked potato, flesh only, 1 medium: 610 mg - Kidney beans, canned, 1 cup: 607 mg Also above a banana on the same table: dried apricots (½ cup, 755 mg), mashed acorn squash (1 cup, 644 mg), prunes (½ cup, 635 mg), and raisins (½ cup, 618 mg).",
+      "sourceName": "NIH ODS",
+      "sourceTitle": "Potassium Fact Sheet for Health Professionals",
+      "sourceUrl": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/",
+      "video": "assets/videos/potassium-foods.mp4",
+      "poster": "assets/videos/potassium-foods.jpg",
+      "made": "2026-11-25"
+    },
+    {
+      "id": "strength-2-days",
+      "title": "Walking Isn't Enough: Strength Train 2 Days a Week",
+      "summary": "Walking is great, but your muscles need work too. The CDC says adults should do muscle-strengthening activities at least 2 days a week, working all the major muscle groups: legs, hips, back, abdomen, chest, shoulders, and arms.",
+      "sourceName": "CDC",
+      "sourceTitle": "Adult Activity: An Overview",
+      "sourceUrl": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+      "video": "assets/videos/strength-2-days.mp4",
+      "poster": "assets/videos/strength-2-days.jpg",
+      "made": "2026-11-24"
+    },
+    {
+      "id": "water",
+      "title": "Do You Really Need 8 Glasses of Water a Day?",
+      "summary": "There’s no magic number. How much you need depends on your health, how active you are, and the weather.",
+      "sourceName": "Mayo Clinic",
+      "sourceTitle": "Water: How much should you drink every day?",
+      "sourceUrl": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256",
+      "video": "assets/videos/water.mp4",
+      "poster": "assets/videos/water.jpg",
+      "made": "2026-11-23"
+    },
+    {
+      "id": "sleep",
+      "title": "Most Adults Need at Least 7 Hours of Sleep",
+      "summary": "Most adults need at least 7 hours of sleep a night. Falling short, over time, can strain your health.",
+      "sourceName": "CDC",
+      "sourceTitle": "About Sleep",
+      "sourceUrl": "https://www.cdc.gov/sleep/about/index.html",
+      "video": "assets/videos/sleep.mp4",
+      "poster": "assets/videos/sleep.jpg",
+      "made": "2026-11-22"
+    },
+    {
+      "id": "walking",
+      "title": "Short Walks Count. Aim for 150 Minutes a Week",
+      "summary": "Adults should aim for at least 150 minutes of moderate activity a week, such as brisk walking.",
+      "sourceName": "CDC",
+      "sourceTitle": "Adult Activity: An Overview",
+      "sourceUrl": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html",
+      "video": "assets/videos/walking.mp4",
+      "poster": "assets/videos/walking.jpg",
+      "made": "2026-11-22"
+    },
+    {
+      "id": "fiber",
+      "title": "Add Fiber Slowly — Beans, Oats, Fruit, and Veg",
+      "summary": "Beans, oats, fruit, and vegetables are rich in fiber, which can help digestion. Increase fiber slowly and drink water with it.",
+      "sourceName": "Mayo Clinic",
+      "sourceTitle": "Dietary fiber: Essential for a healthy diet",
+      "sourceUrl": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
+      "video": "assets/videos/fiber.mp4",
+      "poster": "assets/videos/fiber.jpg",
+      "made": "2026-11-22"
+    }
+  ]
+}

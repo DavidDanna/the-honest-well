@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#244434">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="HW Voice">
+<link rel="apple-touch-icon" href="/assets/rec/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon-32.png">
+<link id="mf" rel="manifest" href="">
+<title>Honest Well · Voice</title>
+<style>
+@font-face{font-family:Outfit;src:url(/assets/fonts/outfit-500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Outfit;src:url(/assets/fonts/outfit-700.woff2) format("woff2");font-weight:700}
+:root{--cream:#FEF9EE;--green:#244434;--leaf:#C86C4C;--ink:#1d2a22;--muted:#5e6b62}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--cream);color:var(--ink);font-family:Outfit,-apple-system,system-ui,sans-serif}
+body{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 14px)}
+header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+header img{width:40px;height:40px;border-radius:10px}
+header .t{flex:1;min-width:0}
+header .t b{display:block;font-size:18px;color:var(--green)}
+header .t span{display:block;font-size:14px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sz{display:flex;gap:6px}
+.sz button{width:44px;height:44px;border-radius:12px;border:2px solid var(--green);background:#fff;color:var(--green);font:700 18px Outfit,system-ui}
+#script{flex:1;overflow-y:auto;background:#fff;border-radius:18px;padding:18px 18px 40px;font-size:30px;line-height:1.5;font-weight:500;box-shadow:0 2px 10px rgba(36,68,52,.08);min-height:120px;flex:1 1 0;-webkit-overflow-scrolling:touch}
+#script.dim{color:var(--muted);font-size:20px}
+.tip{font-size:14px;color:var(--muted);text-align:center;margin:8px 0 2px}
+#timer{text-align:center;font:700 34px Outfit,system-ui;color:var(--green);margin:6px 0;font-variant-numeric:tabular-nums}
+#timer.live{color:#c0392b}
+.controls{display:flex;flex-direction:column;align-items:center;gap:12px}
+#rec{width:108px;height:108px;border-radius:50%;border:6px solid #fff;background:#d63c2f;box-shadow:0 0 0 4px #d63c2f,0 6px 18px rgba(0,0,0,.18);color:#fff;font:700 20px Outfit,system-ui}
+#rec.stop{background:var(--green);box-shadow:0 0 0 4px var(--green),0 6px 18px rgba(0,0,0,.18);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(.95)}}
+audio{width:100%;height:48px}
+.row{display:flex;gap:12px;width:100%}
+.big{flex:1;height:64px;border-radius:18px;border:0;font:700 22px Outfit,system-ui}
+#again{background:#fff;color:var(--green);border:3px solid var(--green)}
+#send{background:var(--leaf);color:#fff}
+#send:disabled{opacity:.6}
+#status{text-align:center;font-size:18px;min-height:24px;color:var(--muted)}
+#done{display:none;text-align:center;padding:10px 0}
+#done .ok{font:700 34px Outfit,system-ui;color:var(--green)}
+#done p{font-size:18px;margin:6px 0 14px;color:var(--muted)}
+#another{background:var(--green);color:#fff;width:100%}
+.back{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;min-height:44px;padding:0 4px;margin:-6px 0 2px;color:var(--green);font:700 17px Outfit,system-ui;text-decoration:none}
+.bigback{display:flex;align-items:center;justify-content:center;margin-top:12px;background:#fff;color:var(--green);border:3px solid var(--green);text-decoration:none;width:100%}
+.hide{display:none!important}
+.alt{font-size:15px;color:var(--muted);text-align:center;margin-top:4px}
+.alt label{color:var(--green);text-decoration:underline}
+.err{color:#b03a2e}
+</style>
+</head>
+<body>
+<a class="back" href="/" id="backTop">← Back to The Honest Well</a>
+<header>
+  <img src="/assets/rec/apple-touch-icon.png" alt="">
+  <div class="t"><b>Today's script</b><span id="meta">Loading…</span></div>
+  <div class="sz"><button id="smaller" aria-label="Smaller text">A−</button><button id="bigger" aria-label="Bigger text">A+</button></div>
+</header>
+
+<div id="script" class="dim">Loading today's script…</div>
+<div class="tip">Quiet room · phone a hand's width from your mouth · short pauses</div>
+<div id="timer">0:00</div>
+
+<div class="controls" id="controls">
+  <button id="rec" aria-label="Record">Record</button>
+  <audio id="preview" controls playsinline class="hide"></audio>
+  <div class="row hide" id="after">
+    <button class="big" id="again">Re-record</button>
+    <button class="big" id="send">Send</button>
+  </div>
+  <div id="status"></div>
+  <div class="alt" id="altwrap"><label for="file">Or send a voice memo file</label><input id="file" type="file" accept="audio/*" class="hide"></div>
+</div>
+
+<div id="done">
+  <div class="ok">Sent ✓</div>
+  <p id="donemsg">Got it. Your voice will go on today's video.</p>
+  <button class="big" id="another">Record another take</button>
+  <a class="big bigback" href="/" id="backDone">Back to The Honest Well</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var qs = new URLSearchParams(location.search);
+  var KEY = qs.get("k") || "";
+  try { if (KEY) localStorage.setItem("hwk", KEY); else KEY = localStorage.getItem("hwk") || ""; } catch (e) {}
+  if (KEY) document.getElementById("mf").href = "/record/manifest?k=" + encodeURIComponent(KEY);
+
+  var $ = function(id){ return document.getElementById(id); };
+  var scriptBox = $("script"), meta = $("meta"), timer = $("timer"), recBtn = $("rec"),
+      preview = $("preview"), after = $("after"), sendBtn = $("send"), status = $("status");
+  var MAX_SECONDS = 120, scriptId = "", blob = null, mr = null, stream = null, chunks = [], t0 = 0, tick = null, wake = null;
+
+  // Text size, remembered on this phone
+  var size = 30; try { size = +localStorage.getItem("hwsize") || 30; } catch (e) {}
+  function applySize(){ if (!scriptBox.classList.contains("dim")) scriptBox.style.fontSize = size + "px"; try { localStorage.setItem("hwsize", size); } catch (e) {} }
+  $("bigger").onclick = function(){ size = Math.min(48, size + 3); applySize(); };
+  $("smaller").onclick = function(){ size = Math.max(18, size - 3); applySize(); };
+
+  function setStatus(msg, isErr){ status.textContent = msg || ""; status.className = isErr ? "err" : ""; }
+  function fmt(s){ s = Math.floor(s); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); }
+
+  function loadScript(){
+    fetch("/api/voice/script", { headers: { "X-Record-Key": KEY }, cache: "no-store" })
+      .then(function(r){ if (r.status === 401 || r.status === 403) throw new Error("key"); return r.json(); })
+      .then(function(d){
+        var s = d.script;
+        if (!s) { scriptBox.textContent = "No script yet today. Check back after 7:30 AM."; meta.textContent = ""; return; }
+        scriptId = s.id;
+        scriptBox.classList.remove("dim");
+        scriptBox.textContent = s.text;
+        meta.textContent = (s.title || s.id) + (s.date ? " · " + s.date : "");
+        applySize();
+      })
+      .catch(function(e){
+        scriptBox.textContent = e.message === "key" ? "This link isn't valid. Please use the link you were sent." : "Couldn't load the script. Check your connection and reopen the page.";
+        meta.textContent = "";
+      });
+  }
+
+  function pickType(){
+    if (!window.MediaRecorder || !MediaRecorder.isTypeSupported) return "";
+    var types = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus"];
+    for (var i = 0; i < types.length; i++) if (MediaRecorder.isTypeSupported(types[i])) return types[i];
+    return "";
+  }
+
+  function startTimer(){ t0 = Date.now(); timer.classList.add("live"); tick = setInterval(function(){
+    var s = (Date.now() - t0) / 1000; timer.textContent = fmt(s); if (s >= MAX_SECONDS) stopRec();
+  }, 250); }
+  function stopTimer(){ clearInterval(tick); timer.classList.remove("live"); }
+
+  function startRec(){
+    if (!navigator.mediaDevices || !window.MediaRecorder) { setStatus("Recording isn't supported here. Use 'send a voice memo file' below.", true); return; }
+    setStatus("");
+    navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } })
+      .then(function(s){
+        stream = s; chunks = [];
+        var type = pickType();
+        mr = type ? new MediaRecorder(s, { mimeType: type }) : new MediaRecorder(s);
+        mr.ondataavailable = function(e){ if (e.data && e.data.size) chunks.push(e.data); };
+        mr.onstop = function(){
+          var t = (mr.mimeType || type || "audio/mp4").split(";")[0];
+          blob = new Blob(chunks, { type: t });
+          stream.getTracks().forEach(function(tr){ tr.stop(); });
+          preview.src = URL.createObjectURL(blob);
+          preview.classList.remove("hide"); after.classList.remove("hide"); recBtn.classList.add("hide");
+          $("altwrap").classList.add("hide");
+          setStatus("Listen back, then tap Send.");
+          if (wake) { try { wake.release(); } catch (e) {} wake = null; }
+        };
+        mr.start(1000);
+        recBtn.textContent = "Stop"; recBtn.classList.add("stop"); recBtn.setAttribute("aria-label", "Stop");
+        startTimer();
+        scriptBox.scrollTop = 0;
+        if (navigator.wakeLock) navigator.wakeLock.request("screen").then(function(w){ wake = w; }).catch(function(){});
+      })
+      .catch(function(){
+        setStatus("Microphone is blocked. On iPhone: Settings › Safari › Microphone › Allow, then reopen this page.", true);
+      });
+  }
+  function stopRec(){
+    stopTimer();
+    if (mr && mr.state !== "inactive") mr.stop();
+    recBtn.textContent = "Record"; recBtn.classList.remove("stop"); recBtn.setAttribute("aria-label", "Record");
+  }
+  recBtn.onclick = function(){ if (mr && mr.state === "recording") stopRec(); else startRec(); };
+
+  function reset(){
+    blob = null; preview.removeAttribute("src"); preview.load();
+    preview.classList.add("hide"); after.classList.add("hide"); recBtn.classList.remove("hide");
+    $("altwrap").classList.remove("hide");
+    $("controls").classList.remove("hide"); $("done").style.display = "none";
+    timer.textContent = "0:00"; sendBtn.disabled = false; sendBtn.textContent = "Send"; setStatus("");
+  }
+  $("again").onclick = reset;
+  $("another").onclick = reset;
+
+  $("file").onchange = function(e){
+    var f = e.target.files && e.target.files[0]; if (!f) return;
+    blob = f; preview.src = URL.createObjectURL(f);
+    preview.classList.remove("hide"); after.classList.remove("hide"); recBtn.classList.add("hide");
+    $("altwrap").classList.add("hide");
+    setStatus("Listen back, then tap Send.");
+  };
+
+  sendBtn.onclick = function(){
+    if (!blob) return;
+    if (blob.size > 10 * 1024 * 1024) { setStatus("That recording is too long (over 10 MB). Please keep it under a minute.", true); return; }
+    sendBtn.disabled = true; sendBtn.textContent = "Sending…"; setStatus("");
+    var type = (blob.type || "audio/mp4").split(";")[0];
+    if (type.indexOf("audio/") !== 0) type = "audio/mp4";
+    fetch("/api/voice/upload", { method: "POST", headers: { "X-Record-Key": KEY, "X-Script-Id": scriptId, "Content-Type": type }, body: blob })
+      .then(function(r){ return r.json().then(function(d){ if (!r.ok || !d.ok) throw new Error(d.error || ("Error " + r.status)); return d; }); })
+      .then(function(){
+        $("controls").classList.add("hide"); $("done").style.display = "block";
+        $("donemsg").textContent = "Got it. Your voice will go on today's video.";
+      })
+      .catch(function(err){
+        sendBtn.disabled = false; sendBtn.textContent = "Send";
+        setStatus("Didn't send: " + err.message + ". Check your connection and tap Send again.", true);
+      });
+  };
+
+  loadScript();
+})();
+</script>
+</body>
+</html>
